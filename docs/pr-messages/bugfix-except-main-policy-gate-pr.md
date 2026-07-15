@@ -1,4 +1,4 @@
-# 🚀 Track A: Resolve issue #221
+# 🚀 Track A: Resolve issue #22
 > **Summary**: Except the main branch from ticket format naming and track ownership checks.
 
 ---
@@ -48,4 +48,5 @@
 
 ---
 
-Closes #221
+Closes #22
+

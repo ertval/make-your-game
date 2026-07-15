@@ -104,6 +104,7 @@ function deriveTicketContext() {
     !processMode &&
     !bypassOwnershipMode &&
     branchName &&
+    branchName !== 'main' &&
     !EXPLICIT_TICKET_BRANCH_PATTERN.test(branchName)
   ) {
     throw new Error(
